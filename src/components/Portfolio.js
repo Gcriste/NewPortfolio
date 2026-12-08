@@ -270,7 +270,7 @@ function Portfolio() {
                           <div className='card-body'>
                             <a href='#demo6' data-toggle='collapse'>
                               <img
-                                src={require('./assets/starChart.png')}
+                                src={require('./assets/star-chart.png')}
                                 className='app img-fluid'
                                 alt='pic of starchart'
                               />
