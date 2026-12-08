@@ -132,6 +132,48 @@ function Portfolio() {
                         <div className='card well portfolio-card'>
                           <div className='card-header'>
                             <h4 className='text-center card-title'>
+                              <strong>StarChart</strong>
+                            </h4>
+                          </div>
+                          <div className='card-body'>
+                            <a href='#demo7' data-toggle='collapse'>
+                              <img
+                                src={require('./assets/star-chart.png')}
+                                className='app img-fluid'
+                                alt='pic of starchart'
+                              />
+                            </a>
+                            <div id='demo7' className='collapse'>
+                              {' '}
+                              <div className='link-container'>
+                                <a
+                                  href='https://spotify-history-six.vercel.app/'
+                                  className='portfolio-link'
+                                >
+                                  <h5>Live Link</h5>
+                                </a>{' '}
+                                <a
+                                  href='https://github.com/Gcriste/spotify-history'
+                                  className='portfolio-link'
+                                >
+                                  {' '}
+                                  <h5>GitHub Link</h5>
+                                </a>
+                              </div>
+                              <p className='app-description'>
+                                An application using the last fm api to show top
+                                played songs and artists. Log in to customize
+                                your own grid.
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div className='col-lg-3 col-sm-6 col-12 image-wrapper'>
+                        <div className='card well portfolio-card'>
+                          <div className='card-header'>
+                            <h4 className='text-center card-title'>
                               <strong>Weather App</strong>
                             </h4>
                           </div>
@@ -260,47 +302,6 @@ function Portfolio() {
                         </div>
                       </div>
 
-                      <div className='col-lg-3 col-sm-6 col-12 image-wrapper'>
-                        <div className='card well portfolio-card'>
-                          <div className='card-header'>
-                            <h4 className='text-center card-title'>
-                              <strong>StarChart</strong>
-                            </h4>
-                          </div>
-                          <div className='card-body'>
-                            <a href='#demo6' data-toggle='collapse'>
-                              <img
-                                src={require('./assets/star-chart.png')}
-                                className='app img-fluid'
-                                alt='pic of starchart'
-                              />
-                            </a>
-                            <div id='demo6' className='collapse'>
-                              {' '}
-                              <div className='link-container'>
-                                <a
-                                  href='https://spotify-history-six.vercel.app/'
-                                  className='portfolio-link'
-                                >
-                                  <h5>Live Link</h5>
-                                </a>{' '}
-                                <a
-                                  href='https://github.com/Gcriste/spotify-history'
-                                  className='portfolio-link'
-                                >
-                                  {' '}
-                                  <h5>GitHub Link</h5>
-                                </a>
-                              </div>
-                              <p className='app-description'>
-                                An application using the last fm api to show top
-                                played songs and artists. Log in to customize
-                                your own grid.
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
                       {/* <div className='col-lg-3 col-sm-6 col-12 image-wrapper'>
                         <div className='card well portfolio-card'>
                           <div className='card-header'>
