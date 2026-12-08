@@ -85,7 +85,7 @@ function Portfolio() {
                           </div>
                         </div>
                       </div>
-                      <div className='col-lg-3 col-sm-6 col-12 image-wrapper'>
+                      {/* <div className='col-lg-3 col-sm-6 col-12 image-wrapper'>
                         <div className='card well portfolio-card'>
                           <div className='card-header'>
                             <h4 className='text-center card-title'>
@@ -124,7 +124,7 @@ function Portfolio() {
                             </div>
                           </div>
                         </div>
-                      </div>
+                      </div> */}
                     </div>
                     <h3 className='portfolio-secondary-header'>Applications</h3>
                     <div className='row top-portfolio-section'>
@@ -233,7 +233,7 @@ function Portfolio() {
                               {' '}
                               <div className='link-container'>
                                 <a
-                                  href='https://google-books-hc1y-lkok7fzzn-griffins-projects-375a85f9.vercel.app/'
+                                  href='https://google-books-hc1y.vercel.app/'
                                   className='portfolio-link'
                                   target='_blank'
                                   rel='noopener noreferrer'
@@ -260,32 +260,32 @@ function Portfolio() {
                         </div>
                       </div>
 
-                      {/* <div className='col-lg-3 col-sm-6 col-12 image-wrapper'>
+                      <div className='col-lg-3 col-sm-6 col-12 image-wrapper'>
                         <div className='card well portfolio-card'>
                           <div className='card-header'>
                             <h4 className='text-center card-title'>
-                              <strong>Gig Finder </strong>
+                              <strong>StarChart</strong>
                             </h4>
                           </div>
                           <div className='card-body'>
                             <a href='#demo6' data-toggle='collapse'>
                               <img
-                                src={require('./assets/gig-finder-new.png')}
+                                src={require('./assets/starChart.png')}
                                 className='app img-fluid'
-                                alt='pic of gigfinder'
+                                alt='pic of starchart'
                               />
                             </a>
                             <div id='demo6' className='collapse'>
                               {' '}
                               <div className='link-container'>
                                 <a
-                                  href='https://newgigfinder.herokuapp.com/'
+                                  href='https://spotify-history-six.vercel.app/'
                                   className='portfolio-link'
                                 >
                                   <h5>Live Link</h5>
                                 </a>{' '}
                                 <a
-                                  href='https://github.com/Gcriste/NewGigFinder'
+                                  href='https://github.com/Gcriste/spotify-history'
                                   className='portfolio-link'
                                 >
                                   {' '}
@@ -293,13 +293,14 @@ function Portfolio() {
                                 </a>
                               </div>
                               <p className='app-description'>
-                                A Gig Finder app that helps musicians find
-                                available future gigs.
+                                An application using the last fm api to show top
+                                played songs and artists. Log in to customize
+                                your own grid.
                               </p>
                             </div>
                           </div>
                         </div>
-                      </div> */}
+                      </div>
                       {/* <div className='col-lg-3 col-sm-6 col-12 image-wrapper'>
                         <div className='card well portfolio-card'>
                           <div className='card-header'>
